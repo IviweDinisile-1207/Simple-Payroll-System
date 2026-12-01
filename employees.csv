@@ -1,0 +1,13 @@
+employeeId,name,department,type,hourlyRate,monthlySalary
+EMP-0001,Sipho Ndlovu,Warehouse,HOURLY,80.00,
+EMP-0002,Thandi Mokoena,Finance,SALARIED,,28000.00
+EMP-0003,Lerato Dlamini,Warehouse,HOURLY,95.50,
+EMP-0004,Johan van Wyk,Maintenance,HOURLY,120.00,
+EMP-0005,Ayesha Patel,HR,SALARIED,,15500.00
+EMP-0006,Kagiso Molefe,Warehouse,HOURLY,72.25,
+EMP-0007,Nomvula Khumalo,IT,SALARIED,,17712.00
+EMP-0008,Pieter Botha,Sales,SALARIED,,42000.00
+EMP-0009,Bongani Zulu,Maintenance,HOURLY,110.00,
+EMP-0010,Fatima Adams,Stores,HOURLY,68.40,
+EMP-0011,Chris Naidoo,IT,SALARIED,,35500.00
+EMP-0012,Zanele Mthembu,Stores,HOURLY,65.00,
